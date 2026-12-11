@@ -1,0 +1,8 @@
+langchain
+langchain-core
+
+
+groq
+langchain-groq
+
+python-dotenv

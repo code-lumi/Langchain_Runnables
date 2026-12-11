@@ -1,0 +1,13 @@
+from langchain_groq import ChatGroq
+from dotenv import load_dotenv
+
+load_dotenv
+
+model = ChatGroq(model="openai/gpt-oss-20b")
+
+for chunks in model.stream(
+    "Explain Agentic AI"
+):
+    print(chunks.content, end="", flush=True)
+    
+    
